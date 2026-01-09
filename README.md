@@ -1,1 +1,1 @@
-# itsivyma.gihub.io
+# itsivyma.github.io
